@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iviai-studio/iviai-studio/main/img/banner.png" alt="IVIAI Studio" width="760" />
+  <img src="https://raw.githubusercontent.com/iviai-studio/iviai-studio/main/img/banner.png" alt="IVIai Studio" width="760" />
 </p>
 
 <h3 align="center">Image, Video and Audio AI Studio</h3>
@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://iviai.org">Website (iviai.org)</a> ·
   <a href="https://github.com/iviai-studio/iviai-studio">Desktop &amp; Web App</a> ·
-  <a href="https://github.com/iviai-studio/iviai-server">IVIAI Server (V2)</a> ·
+  <a href="https://github.com/iviai-studio/iviai-server">IVIai Server (V2)</a> ·
   <a href="https://github.com/iviai-studio/iviai-server-base">Base Runtime Image</a>
 </p>
 
@@ -68,4 +68,4 @@ Published automatically to both **GitHub Container Registry (GHCR)** and **Docke
 
 ## Attribution & Open Ecosystem
 
-**IVIAI Studio** is an independent project. The desktop/web application is derived from [ForgeHub](https://github.com/huchukato/ForgeHub) (`© 2025 huchukato`) under the **Business Source License 1.1** (transitioning to Apache 2.0 per its Change Date), preserving full license compliance and bidirectional code exchange with upstream. The server and base runtime repositories (`iviai-server` and `iviai-server-base`) are original works licensed under **Apache License 2.0**.
+**IVIai Studio** is an independent project. The desktop/web application is derived from [ForgeHub](https://github.com/huchukato/ForgeHub) (`© 2025 huchukato`) under the **Business Source License 1.1** (transitioning to Apache 2.0 per its Change Date), preserving full license compliance and bidirectional code exchange with upstream. The server and base runtime repositories (`iviai-server` and `iviai-server-base`) are original works licensed under **Apache License 2.0**.
